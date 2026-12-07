@@ -1,0 +1,27 @@
+# 認証情報とローカル環境 / Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 取得データ・DB・実行記録 / Downloaded data, databases and run artifacts
+EdinetcodeDlInfo.csv
+Edinetcode*.zip
+downloaded_csvs/
+data/
+_edinet_history.sqlite3*
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.dump
+run_report_*.json
+*.log
+.partial_*/
+*.tmp
+*.pem
+*.key
